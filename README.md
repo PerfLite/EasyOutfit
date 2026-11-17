@@ -28,7 +28,7 @@
 
 | File / Файл | Description / Описание | Link / Ссылка |
 |---|---|---|
-| `EasyOutfit-v1.0.0.zip` | Main mod release (SE & AE) · Основной архив мода (SE и AE) | [Nexus Mods](https://www.nexusmods.com/skyrimspecialedition/mods/198594) · [GitHub](https://github.com/PerfLite/EasyOutfit/releases/latest/download/EasyOutfit-v1.0.0.zip) |
+| `EasyOutfit-v1.0.0.zip` | Main mod release (Skyrim SE 1.5.97) · Основной архив мода (Skyrim SE 1.5.97) | [Nexus Mods](https://www.nexusmods.com/skyrimspecialedition/mods/198594) · [GitHub](https://github.com/PerfLite/EasyOutfit/releases/latest/download/EasyOutfit-v1.0.0.zip) |
 
 > Older versions and changelogs: [Releases](https://github.com/PerfLite/EasyOutfit/releases) ·
 > Старые версии и список изменений: [Релизы](https://github.com/PerfLite/EasyOutfit/releases)
@@ -37,7 +37,7 @@
 
 ## English
 
-A native C++ SKSE64 plugin powered by [CommonLibSSE-ng](https://github.com/CharmedBaryon/CommonLibSSE-ng) for transmogrification and visual cosmetic outfit management in Skyrim Special Edition and Anniversary Edition. Wear any gear for optimal stats while maintaining your preferred cosmetic appearance.
+A native C++ SKSE64 plugin powered by [CommonLibSSE-ng](https://github.com/CharmedBaryon/CommonLibSSE-ng) for transmogrification and visual cosmetic outfit management in Skyrim Special Edition (1.5.97). Wear any gear for optimal stats while maintaining your preferred cosmetic appearance.
 
 ### Features
 
@@ -51,10 +51,12 @@ A native C++ SKSE64 plugin powered by [CommonLibSSE-ng](https://github.com/Charm
 
 #### Requirements
 
-- [Skyrim Special Edition](https://store.steampowered.com/app/489830/) (`1.5.97`) / [Anniversary Edition](https://store.steampowered.com/app/489830/) (`1.6.x`, `1.6.1170+`)
-- [SKSE64](https://skse.silverlock.org/)
+- [Skyrim Special Edition](https://store.steampowered.com/app/489830/) (`1.5.97`)
+- [SKSE64](https://skse.silverlock.org/) (build `2.0.20` for 1.5.97)
 - [Address Library for SKSE Plugins](https://www.nexusmods.com/skyrimspecialedition/mods/32444)
 - [SKSE Menu Framework](https://www.nexusmods.com/skyrimspecialedition/mods/120352)
+
+> **Important:** EasyOutfit is currently tested and supported strictly on **Skyrim SE 1.5.97**. Newer AE runtimes (1.6.x / 1.7.x) are currently **NOT** supported.
 
 #### Steps
 
@@ -88,7 +90,7 @@ MIT — see [LICENSE](LICENSE).
 
 ## Русский
 
-Нативный SKSE64-плагин на C++ (на базе [CommonLibSSE-ng](https://github.com/CharmedBaryon/CommonLibSSE-ng)) для трансмогрификации (косметических нарядов) в Skyrim Special Edition и Anniversary Edition. Носите любые доспехи ради защиты и характеристик, сохраняя любимый внешний облик.
+Нативный SKSE64-плагин на C++ (на базе [CommonLibSSE-ng](https://github.com/CharmedBaryon/CommonLibSSE-ng)) для трансмогрификации (косметических нарядов) в Skyrim Special Edition (1.5.97). Носите любые доспехи ради защиты и характеристик, сохраняя любимый внешний облик.
 
 ### Возможности
 
@@ -102,10 +104,12 @@ MIT — see [LICENSE](LICENSE).
 
 #### Требования
 
-- [Skyrim Special Edition](https://store.steampowered.com/app/489830/) (`1.5.97`) / [Anniversary Edition](https://store.steampowered.com/app/489830/) (`1.6.x`, `1.6.1170+`)
-- [SKSE64](https://skse.silverlock.org/)
+- [Skyrim Special Edition](https://store.steampowered.com/app/489830/) (`1.5.97`)
+- [SKSE64](https://skse.silverlock.org/) (сборка `2.0.20` для 1.5.97)
 - [Address Library for SKSE Plugins](https://www.nexusmods.com/skyrimspecialedition/mods/32444)
 - [SKSE Menu Framework](https://www.nexusmods.com/skyrimspecialedition/mods/120352)
+
+> **Важно:** EasyOutfit на данный момент строго протестирован и поддерживается для **Skyrim SE 1.5.97**. Версии AE (1.6.x / 1.7.x) в данный момент **НЕ** поддерживаются.
 
 #### Шаги
 
