@@ -133,7 +133,7 @@ xmake -y
 - [gottyduke](https://www.nexusmods.com/skyrimspecialedition/mods/120352) — за [SKSE Menu Framework](https://www.nexusmods.com/skyrimspecialedition/mods/120352) и интеграцию ImGui.
 - [CharmedBaryon](https://github.com/CharmedBaryon) — за библиотеку [CommonLibSSE-ng](https://github.com/CharmedBaryon/CommonLibSSE-ng).
 
-### Лицензияя
+### Лицензия
 
 MIT — см. [LICENSE](LICENSE).
 
